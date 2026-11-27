@@ -1,0 +1,20 @@
+# Qoder Sites local descriptor (workbench binding, not source)
+*.qoder.site
+.qoder/
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local experiments (throwaway)
+scratch/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
